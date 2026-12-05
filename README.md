@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Poojitha Rayapu 👋
 
-<!--
-**poojitharayapu/poojitharayapu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Generative AI Engineer** from Nellore, India.
 
-Here are some ideas to get you started:
+## 🚀 What I'm learning
+- Large Language Models (LLMs)
+- Hugging Face Transformers
+- Prompt Engineering
+- RAG (Retrieval-Augmented Generation)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Python
+- SQL
+- Streamlit
+- Gemini API
+- Hugging Face
+
+## 📌 Projects
+- **AI Study Assistant**: Streamlit + Gemini
+
+## 🎓 Education
+B.Tech in Computer Science, NBKR Institute of Science and Technology
