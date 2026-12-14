@@ -17,6 +17,7 @@ Aspiring **Generative AI Engineer** from Nellore, India.
 
 ## 📌 Projects
 - **AI Study Assistant**: Streamlit + Gemini
+- **AI Prompt Engineering Playground**: Streamlit + Gemini
 
 ## 🎓 Education
 B.Tech in Computer Science, NBKR Institute of Science and Technology
